@@ -134,9 +134,20 @@ fig.update_layout(
     )],
 )
 
+# Sumbu X dan Y melalui titik awal kereta (0, 0)
+sumbu = dict(zeroline=False, showline=True, linecolor="#64748b", mirror=True,
+             showgrid=True, gridcolor="#e2e8f0", showticklabels=True)
+fig.update_xaxes(**sumbu)
+fig.update_yaxes(**sumbu)
+garis_sumbu = dict(color="#334155", width=2, dash="dash")
+fig.add_hline(y=0, line=garis_sumbu, layer="below",
+              annotation_text="+X (Depan)", annotation_position="top right")
+fig.add_vline(x=0, line=garis_sumbu, layer="below",
+              annotation_text="+Y (Kiri)", annotation_position="top right")
+
 kiri, kanan = st.columns([4, 1])
 with kiri:
-    st.plotly_chart(fig, config={"scrollZoom": True})
+    st.plotly_chart(fig, theme=None, config={"scrollZoom": True})
 with kanan:
     st.subheader("Hasil")
     st.write(f"**F1:** ({f1x:.2f}, {f1y:.2f}) N")
