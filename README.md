@@ -6,7 +6,19 @@ Project ini merupakan aplikasi simulasi interaktif berbasis Python yang menerapk
 
 Aplikasi ini dibuat untuk memvisualisasikan konsep penjumlahan vektor, komponen gaya, resultan gaya, dan penerapan Hukum II Newton melalui simulasi gerak kereta barang secara interaktif.
 
-## 2. Tujuan Project
+## 2. Anggota Kelompok
+
+Project ini dikerjakan secara berkelompok dengan anggota sebagai berikut:
+
+| No. | Nama Anggota | NIM |
+|---|---|---|
+| 1 | Puti Nurul Atillah | 2610931014 |
+| 2 | Brylian Adhila Manelsa | 2610932025 |
+| 3 | Muhammad Akhtar Abdillah | 2610932033 |
+| 4 | Aira Arifatunnisa | 2610933039 |
+| 5 | Fitri Aulia Ramadhani | 2610937005 |
+
+## 3. Tujuan Project
 
 - Memahami konsep dasar vektor dan penjumlahan gaya.
 - Menghitung komponen gaya pada sumbu X dan Y.
@@ -14,13 +26,13 @@ Aplikasi ini dibuat untuk memvisualisasikan konsep penjumlahan vektor, komponen 
 - Memahami hubungan antara resultan gaya, massa, dan percepatan.
 - Memvisualisasikan pengaruh gaya terhadap perpindahan benda.
 
-## 3. Teknologi yang Digunakan
+## 4. Teknologi yang Digunakan
 
 - **Python** – Bahasa pemrograman utama.
 - **Tkinter** – Framework untuk membangun antarmuka grafis (GUI).
 - **Math** – Modul matematika untuk perhitungan trigonometri dan vektor.
 
-## 4. Fitur Aplikasi
+## 5. Fitur Aplikasi
 
 ### A. Input Parameter Simulasi
 
@@ -68,7 +80,7 @@ Aplikasi menyediakan visualisasi yang mencakup:
 
 Aplikasi memeriksa input agar sesuai dengan ketentuan perhitungan. Massa kereta dan durasi simulasi harus bernilai lebih dari nol, sedangkan seluruh kolom input harus berisi angka.
 
-## 5. Konsep dan Rumus yang Digunakan
+## 6. Konsep dan Rumus yang Digunakan
 
 ### A. Komponen Vektor
 
@@ -108,7 +120,7 @@ Perpindahan dihitung menggunakan persamaan:
 
 s = ½ × a × t²
 
-Keterangan:
+**Keterangan:**
 - F = Besar gaya (N)
 - θ = Sudut gaya (derajat)
 - R = Resultan gaya (N)
@@ -117,7 +129,7 @@ Keterangan:
 - s = Perpindahan (m)
 - t = Waktu (sekon)
 
-## 6. Struktur Project
+## 7. Struktur Project
 
 ```text
 Simulasi-Vektor-Kereta/
@@ -126,7 +138,7 @@ Simulasi-Vektor-Kereta/
 └── README.md
 ```
 
-## 7. Cara Menjalankan Aplikasi
+## 8. Cara Menjalankan Aplikasi
 
 1. Pastikan Python sudah terinstal pada komputer.
 2. Clone repository GitHub:
@@ -146,7 +158,7 @@ python simulasi_vektor_kereta.py
 
 **Catatan:** Aplikasi menggunakan Tkinter yang umumnya sudah tersedia dalam instalasi Python standar. Pastikan dukungan Tkinter tersedia pada sistem yang digunakan.
 
-## 8. Contoh Parameter Awal
+## 9. Contoh Parameter Awal
 
 Aplikasi menyediakan nilai awal sebagai berikut:
 
@@ -161,12 +173,12 @@ Aplikasi menyediakan nilai awal sebagai berikut:
 
 Nilai tersebut dapat diubah sesuai kebutuhan simulasi.
 
-## 9. Penggunaan Project
+## 10. Penggunaan Project
 
 Project ini ditujukan sebagai media pembelajaran dan visualisasi penerapan konsep vektor dalam bidang fisika dan Teknik Industri, khususnya untuk memahami pengaruh dua gaya yang bekerja pada suatu benda terhadap arah gerak, percepatan, dan perpindahannya.
 
 ---
 
-**Project: Simulasi Vektor Gaya – Penarikan Kereta Barang**  
-**Language: Python**  
-**Interface: Tkinter GUI**
+**Project:** Simulasi Vektor Gaya – Penarikan Kereta Barang  
+**Language:** Python  
+**Interface:** Tkinter GUI
